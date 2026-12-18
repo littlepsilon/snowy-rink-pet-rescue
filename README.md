@@ -17,6 +17,14 @@ A cozy, relaxing 3D winter ice-skating browser game built with Three.js and proc
 - **Gentle Audio & Built-in Break Prompts**: Soft 3/4 winter celesta/marimba waltz synthesized in real time via Web Audio, plus optional cozy rest prompts every 3 rounds.
 - **3 Languages Built In**: Instant switching between English (`EN`), Bahasa Melayu (`BM`), and Korean (`한국어`).
 
+## Design Philosophy
+- **Stress-Free Metaphor & "Safe Failure":** Inspired by the real-world work of animal shelters, this game distills the theme of rescuing stray animals into a whimsical ice-rink playground, removing the heavy stress and potential trauma of realistic depictions. Wolves symbolize feralization, yet even if a pet is taken, the design gently frames it as a continuation of life in the wild—ensuring that losing never feels punishing or distressing for children.
+- **Wonder & Visual Comfort:** Set in a snowy winter landscape to spark curiosity—particularly for children in warm, tropical climates who rarely experience snow. A low-saturation color palette and a wide, stable camera angle provide a calm, comfortable viewing experience.
+- **Language-Free, Intuitive UX:** Eliminates text-heavy instructions in favor of visual cues, filling slots, and gauges, allowing children of any language background to grasp the mechanics naturally.
+- **Emergent Play & Discovery:** Beyond the core rescue loop, unscripted interactions with the snow, 8-note ice xylophone, props, and characters encourage players to experiment and enjoy the simple thrill of discovery.
+- **Accessible Pacing:** Short, focused sessions (`90–140s`, always under 4 minutes) paired with forgiving NPC difficulty (outside the highest tier) let players experience the satisfaction of winning while keeping the focus on the pure joy of skating.
+
+
 ## Screenshots
 
 | Start Screen | Live 3D Gameplay |
